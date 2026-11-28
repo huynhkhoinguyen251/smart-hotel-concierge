@@ -1,6 +1,6 @@
 # Danh sách API
 
-Dựa trên [proposal.md](proposal.md) và [erd.md](erd.md). Tài liệu này chỉ gồm tính năng Core và Extended; tính năng Optional chỉ được thêm khi đã được đồng ý.
+Dựa trên [erd.md](erd.md). Tài liệu này chỉ gồm tính năng Core và Extended.
 
 ## Quy ước chung
 
@@ -57,7 +57,7 @@ Mọi `message`, `reason` và dữ liệu hiển thị cho người dùng phải
 - `user_id` lấy từ token, không lấy từ dữ liệu gửi lên.
 - Tài khoản `admin` không được tạo đơn hay yêu cầu của khách: `POST /bookings`, `/service-bookings`, `/food-orders`, `/tour-bookings`, `/transport-bookings`, `/tickets`, `/reviews` trả `403` "Admin accounts cannot make guest bookings or requests". Các API xem dữ liệu của chính mình vẫn dùng được.
 - Không bao giờ trả `password_hash`.
-- Trạng thái chỉ được đổi theo luồng ở Mục 5 của `proposal.md`.
+- Trạng thái chỉ được đổi theo luồng trạng thái đã quy định cho từng loại đơn.
 - Khi khai báo route, đặt địa chỉ cố định trước địa chỉ có tham số, ví dụ `/rooms/compare` trước `/rooms/:id`.
 
 ## Core
