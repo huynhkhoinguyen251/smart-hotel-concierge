@@ -34,7 +34,6 @@ export const DEMO_QR_NOTE = 'Demo only. No real money is charged.';
 export const REFUND_CONFIRM_MESSAGE = 'Mark this payment as refunded? No real money is moved.';
 
 export const MY_PAYMENTS_PAGE_SIZE = 10;
-export const ADMIN_PAYMENTS_PAGE_SIZE = 10;
 
 // Tên và địa chỉ in trên hóa đơn (dữ liệu demo).
 export const HOTEL_NAME = 'Smart Hotel Concierge';

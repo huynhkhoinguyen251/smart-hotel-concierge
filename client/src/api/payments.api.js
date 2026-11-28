@@ -16,11 +16,6 @@ export const getMyPayments = async ({ page, limit } = {}) => {
   return { payments: body.data, items: body.data, pagination: body.pagination };
 };
 
-export const getMyPayment = async (id) => {
-  const body = await client.get(`/payments/${id}`);
-  return body.data;
-};
-
 // Hóa đơn; chưa thanh toán thì 404.
 export const getInvoice = async (paymentId) => {
   const body = await client.get(`/payments/${paymentId}/invoice`);

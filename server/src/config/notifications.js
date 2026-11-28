@@ -2,10 +2,6 @@
 // thông báo nằm ở đây. Nội dung bằng tiếng Anh, ngắn, có số đơn, số phòng hoặc ngày.
 import { PAYMENT_HOLD_MINUTES } from './payments.js';
 
-export const NOTIFICATION_TYPES = ['booking', 'service', 'food_order', 'tour', 'transport', 'payment', 'support'];
-
-export const MAX_NOTIFICATION_TITLE_LENGTH = 200;
-
 // 5 loại đơn ("kind" giống target.type của thanh toán): loại thông báo, tên gọi,
 // trang của khách và trang của admin (đường dẫn của frontend).
 export const ORDER_KINDS = {
@@ -45,7 +41,6 @@ export const SUPPORT_PATHS = {
   guestPath: (id) => `/support/${id}`,
   adminPath: (id) => `/admin/tickets/${id}`,
 };
-export const invoicePath = (paymentId) => `/payments/${paymentId}/invoice`;
 
 const REFUND_NOTE = ' Your payment has been refunded.';
 

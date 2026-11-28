@@ -1,4 +1,4 @@
-import { body, query } from 'express-validator';
+import { body } from 'express-validator';
 import { BOOKING_STATUSES } from '../../config/booking.js';
 import { bookingIdValidator, bookingStatusQueryRule } from '../bookings.validator.js';
 import { paginationRules, queryIntRule } from '../common.rules.js';

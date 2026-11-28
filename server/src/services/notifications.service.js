@@ -221,7 +221,7 @@ export const listMyNotifications = async (userId, { page, limit, unread_only = f
   ]);
 
   return {
-    notifications: notifications.map(({ user_id, ...notification }) => notification),
+    notifications: notifications.map(({ user_id: _userId, ...notification }) => notification),
     pagination: { page: pagination.page, limit: pagination.limit, total },
     unreadCount,
   };
@@ -237,7 +237,7 @@ export const markMyNotificationRead = async (userId, id) => {
     throw new AppError(403, 'You do not have permission to access this notification');
   }
   await notificationsModel.markNotificationRead(id);
-  const { user_id, ...data } = notification;
+  const { user_id: _userId, ...data } = notification;
   return { notification: { ...data, is_read: true }, unreadCount: await notificationsModel.countUnread(userId) };
 };
 
