@@ -10,7 +10,7 @@ export const COLORS = {
   seaActive: '#083A50',
   seaTint: '#E6F0F4',
   seaLine: '#9CC3D3',
-  sun: '#F5A524',
+  sun: '#f5A524',
   sunHover: '#FFB63D',
   sunActive: '#E0921A',
   ground: '#F2F6F9',
