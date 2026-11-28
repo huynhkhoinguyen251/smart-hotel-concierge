@@ -1,4 +1,4 @@
-// Hằng số nghiệp vụ của dịch vụ khách sạn, theo Mục 5 của proposal.md.
+// Hằng số nghiệp vụ của dịch vụ khách sạn.
 
 // 8 giá trị ENUM của cột services.category trong database/schema.sql.
 export const SERVICE_CATEGORIES = [

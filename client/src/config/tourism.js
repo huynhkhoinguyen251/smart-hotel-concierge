@@ -1,4 +1,4 @@
-// Du lịch: tour địa phương và vận chuyển (Mục 5 của proposal.md, mục 6 của docs/api.md).
+// Du lịch: tour địa phương và vận chuyển (mục 6 của docs/api.md).
 // Giới hạn giống backend (server/src/config/tourism.js); backend vẫn kiểm tra lại.
 import { PAYMENT_HOLD_MINUTES } from './payments.js';
 

@@ -11,7 +11,7 @@ import {
 } from '../bookings.service.js';
 import * as notificationsService from '../notifications.service.js';
 
-// Luồng trạng thái theo Mục 5 của proposal.md. Admin hủy không bị giới hạn 24 giờ.
+// Luồng trạng thái của đơn đặt phòng. Admin hủy không bị giới hạn 24 giờ.
 // pending → confirmed chỉ xảy ra khi khách thanh toán (POST /payments), admin không duyệt nữa.
 // Hủy đơn đã thanh toán thì thanh toán chuyển refunded (cancelBookingWithServices).
 const ALLOWED_TRANSITIONS = {

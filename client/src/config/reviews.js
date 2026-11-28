@@ -1,4 +1,4 @@
-// Đánh giá (Mục 5 của proposal.md, mục 8 của docs/api.md). Giống server/src/config/reviews.js.
+// Đánh giá (mục 8 của docs/api.md). Giống server/src/config/reviews.js.
 // type: tên loại backend trả trong target.type của GET /reviews.
 // field: khóa gửi lên POST /reviews; doneStatus: trạng thái "đã hoàn thành" mới được đánh giá;
 // detailPath(id): trang chi tiết đơn của tôi; adminPath(id): trang chi tiết đơn của admin.

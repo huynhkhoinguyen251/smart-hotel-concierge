@@ -1,4 +1,4 @@
-// Các thao tác admin trên yêu cầu của khách (mục 9 của docs/api.md, luồng ở Mục 5 của proposal.md).
+// Các thao tác admin trên yêu cầu của khách (mục 9 của docs/api.md).
 // Giống các TRANSITIONS của backend (server/src/config/services.js, food.js, tickets.js).
 // Mỗi thao tác: status (trạng thái mới), label (nút), variant, title/message (hộp thoại),
 // success (thông báo sau khi xong). confirm: false thì làm ngay, không hỏi lại.

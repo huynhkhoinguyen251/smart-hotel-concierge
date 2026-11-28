@@ -1,4 +1,4 @@
-// Hằng số nghiệp vụ của đặt phòng, theo Mục 5 của proposal.md.
+// Hằng số nghiệp vụ của đặt phòng.
 
 // Giờ nhận phòng (giờ địa phương của server).
 export const CHECK_IN_HOUR = 14;

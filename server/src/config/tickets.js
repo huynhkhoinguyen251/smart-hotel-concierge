@@ -1,4 +1,4 @@
-// Hằng số nghiệp vụ của yêu cầu hỗ trợ, theo Mục 5 của proposal.md và mục 7 của docs/api.md.
+// Hằng số nghiệp vụ của yêu cầu hỗ trợ, theo mục 7 của docs/api.md.
 
 export const TICKET_STATUSES = ['open', 'in_progress', 'resolved'];
 

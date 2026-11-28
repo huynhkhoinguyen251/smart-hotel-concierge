@@ -1,4 +1,4 @@
-// Hằng số nghiệp vụ của đánh giá, theo Mục 5 của proposal.md và mục 8 của docs/api.md.
+// Hằng số nghiệp vụ của đánh giá, theo mục 8 của docs/api.md.
 
 // Các loại đơn được đánh giá. Mỗi đánh giá gắn với đúng một loại.
 // field: tên trường trong body; column: cột trong bảng reviews; doneStatus: trạng thái

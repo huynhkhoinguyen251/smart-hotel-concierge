@@ -1,4 +1,4 @@
-// Đồ ăn và đồ uống (Mục 5 của proposal.md). Giới hạn giống backend (server/src/config/food.js).
+// Đồ ăn và đồ uống. Giới hạn giống backend (server/src/config/food.js).
 import { PAYMENT_HOLD_MINUTES } from './payments.js';
 
 // 3 loại món trong thực đơn và nhãn hiển thị.

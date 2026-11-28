@@ -1,5 +1,5 @@
-// Hằng số nghiệp vụ của du lịch (tour và vận chuyển), theo Mục 5 của proposal.md
-// và bảng tính tiền ở mục 6 của docs/api.md.
+// Hằng số nghiệp vụ của du lịch (tour và vận chuyển), theo bảng tính tiền
+// ở mục 6 của docs/api.md.
 // Trạng thái và luồng trạng thái dùng chung với dịch vụ khách sạn (config/services.js).
 
 // Số người của một đơn tour.

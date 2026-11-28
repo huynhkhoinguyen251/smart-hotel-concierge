@@ -51,7 +51,7 @@ export const getStatusConfig = (status) => {
   return { label: text.charAt(0).toUpperCase() + text.slice(1), tone: 'slate' };
 };
 
-// Các tab lọc của trang "My bookings", theo đúng luồng trạng thái trong proposal.
+// Các tab lọc của trang "My bookings", theo đúng luồng trạng thái của đơn đặt phòng.
 export const BOOKING_STATUS_TABS = toTabs([
   'pending',
   'confirmed',

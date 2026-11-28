@@ -1,4 +1,4 @@
-// Quản lý đơn đặt phòng (admin), theo luồng trạng thái ở Mục 5 của proposal.md.
+// Quản lý đơn đặt phòng (admin), theo luồng trạng thái của đơn đặt phòng.
 
 const SERVICES_NOTE =
   'Pending and confirmed service requests of this booking will also be cancelled.';

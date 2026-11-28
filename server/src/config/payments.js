@@ -1,4 +1,4 @@
-// Thanh toán QR giả lập và hóa đơn (mục 11 của docs/api.md, Mục 5 của proposal.md).
+// Thanh toán QR giả lập và hóa đơn (mục 11 của docs/api.md).
 // Phương án A: cả 5 loại đơn đều thanh toán bằng QR ngay sau khi đặt.
 
 const DEFAULT_HOLD_MINUTES = 15;

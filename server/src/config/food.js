@@ -1,4 +1,4 @@
-// Hằng số nghiệp vụ của đồ ăn và đồ uống, theo Mục 5 của proposal.md.
+// Hằng số nghiệp vụ của đồ ăn và đồ uống.
 
 // 3 giá trị ENUM của cột menu_items.category trong database/schema.sql.
 export const MENU_CATEGORIES = ['food', 'coffee', 'drink'];

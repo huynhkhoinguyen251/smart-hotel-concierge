@@ -1,4 +1,4 @@
-// 5 loại dịch vụ khách sạn (Mục 5 của proposal.md). Dịch vụ vận chuyển (motorbike_rental,
+// 5 loại dịch vụ khách sạn. Dịch vụ vận chuyển (motorbike_rental,
 // airport_pickup, shuttle) không nằm ở đây; chúng thuộc trang Tours.
 // unit: đơn vị số lượng (số ít, số nhiều); priceUnit: chữ hiện sau giá;
 // bookingStatuses: trạng thái đơn đặt phòng cần có để đặt (backend kiểm tra lại).
