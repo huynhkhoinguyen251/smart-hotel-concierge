@@ -2,7 +2,7 @@
 
 **Trạng thái:** đã duyệt. Sơ đồ ERD nằm trong [erd.md](erd.md).
 
-Dựa trên [proposal.md](proposal.md). Có tất cả 22 bảng. Mọi bảng dùng `id` làm Primary Key.
+Có tất cả 22 bảng. Mọi bảng dùng `id` làm Primary Key.
 
 ## Thực thể và thuộc tính chính
 

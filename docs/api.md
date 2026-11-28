@@ -479,6 +479,8 @@ Dữ liệu của `POST` và `PUT /admin/vouchers/:id`:
 
 ### 13. So sánh và gợi ý
 
+Không triển khai trong phiên bản này; được đưa vào hướng phát triển.
+
 | Method | Endpoint | Quyền | Mô tả |
 |---|---|---|---|
 | GET | `/rooms/compare?ids=1,2,3` | Public | So sánh phòng theo giá, tiện nghi và điểm đánh giá |
